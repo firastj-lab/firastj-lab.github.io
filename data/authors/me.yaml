@@ -1,0 +1,64 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Firas Tarik Jasim
+  given: Firas
+  family: Jasim
+  alternate: فراس طارق جاسم
+role: Assistant Lecturer · Ph.D. Research Scholar
+bio: I am an Assistant Lecturer at Northern Technical University, Iraq, and a Ph.D.
+  Research Scholar in Computer Science at Shivaji University, India. My research explores
+  AI-driven cybersecurity, SQL injection detection, adversarial machine learning,
+  and secure large language models. I welcome research collaborations and constructive
+  academic exchange.
+affiliations:
+- name: Northern Technical University, Iraq
+  url: https://staff.ntu.edu.iq/firas.tj?current_lang=en
+- name: Shivaji University, India
+  url: https://www.unishivaji.ac.in/
+links:
+- icon: at-symbol
+  url: mailto:Firas.tj@ntu.edu.iq
+  label: Email
+- icon: academicons/google-scholar
+  url: https://scholar.google.com/citations?user=JqLPLlEAAAAJ&hl=en
+  label: Google Scholar
+- icon: academicons/orcid
+  url: https://orcid.org/0009-0002-3129-3136
+  label: ORCID
+- icon: academicons/researchgate
+  url: https://www.researchgate.net/profile/Firas-Jasim-10
+  label: ResearchGate
+- icon: academicons/scopus
+  url: https://www.scopus.com/authid/detail.uri?authorId=59308313500
+  label: Scopus
+- icon: hero/globe-alt
+  url: https://staff.ntu.edu.iq/firas.tj?current_lang=en
+  label: University profile
+interests:
+- Cybersecurity
+- SQL injection detection and prevention
+- Adversarial machine learning
+- Deep learning and artificial intelligence
+- Intrusion detection and early threat detection
+- LLM and Text-to-SQL security
+- Explainable AI
+education:
+- degree: Ph.D. Computer Science (in progress)
+  institution: Shivaji University, India
+  start: '2025-09-01'
+- degree: Master’s degree — Cybersecurity
+  institution: Acharya Nagarjuna University, India
+  start: '2017-06-14'
+  end: '2019-05-15'
+- degree: B.Sc. Computer Science
+  institution: Tikrit University, Iraq
+  start: '2010-09-20'
+  end: '2014-06-25'
+experience:
+- role: Assistant Lecturer / Department coordination experience
+  org: Northern Technical University
+  start: '2023-03-29'
+  summary: Academic coordination in Electronic Technologies and Medical Device Technologies;
+    experience in departmental administration and examination committees.
